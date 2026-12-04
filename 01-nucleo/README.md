@@ -1,8 +1,8 @@
 # Skills do Núcleo · Rebase
 
 Quatro skills pra montar e manter o seu Núcleo com a IA te entrevistando, em vez de escrevendo por
-você. Elas seguem o Guia do Núcleo e o que o Fred mostrou na aula: uma pergunta por vez, as suas
-palavras, número só quando você sustenta, e quem decide o que é verdade é você.
+você. Elas seguem o Guia do Núcleo e os acréscimos da aula: uma pergunta por vez, as suas palavras,
+número só quando você sustenta, e quem decide o que é verdade é você.
 
 | skill | quando usar | o que faz |
 |---|---|---|
@@ -35,16 +35,17 @@ qualquer agente que leia esse formato.
 
 4. Abra o Claude Code dentro de `~/meu-nucleo/` e chame `/nucleo-montar`.
 
-Se você vai seguir até o CV por vaga e a cover letter, o [README da raiz](../README.md) monta um
-projeto só com as três etapas.
+Se você vai seguir a trilha inteira, o [README da raiz](../README.md) monta um projeto só com as
+cinco etapas: Núcleo, Alvo, CV base, CV por vaga e cover letter.
 
-O Núcleo fica em `~/meu-nucleo/nucleo.md`. Quando for entregar, cole o conteúdo no Notion ou num
-Google Doc e mande o link por DM pro Fred e pro Gabs. No canal da turma não: é coisa pessoal sua.
+O Núcleo fica em `~/meu-nucleo/nucleo.md`, no seu projeto. Se preferir, cole o conteúdo num Notion ou
+num Google Doc seus. Quando for entregar, siga o combinado da mentoria: é documento pessoal e não vai
+pra canal público.
 
 **Privacidade.** O `nucleo.md` guarda a sua pretensão salarial, a sua carreira inteira e, nas fontes,
 os seus CVs. Essa pasta nunca vira repositório público: se quiser versionar, repositório privado, e
 nada de subir junto com código de trabalho. Se preferir trabalhar dentro do clone deste repositório,
-o `.gitignore` dele já ignora `nucleo.md` e `fontes/`.
+o `.gitignore` da raiz dele já ignora `nucleo.md`, `alvo.md`, `cv-base.md` e `fontes/`.
 
 **Usa ChatGPT, ou o Claude no navegador?** A pasta `chatgpt/` tem as mesmas 4 skills num texto só de
 instruções pra um Projeto, e o passo a passo pra montar. O seu documento no Notion ou Google Doc
@@ -52,8 +53,8 @@ faz o papel do `nucleo.md`.
 
 ## Como usar bem
 
-- Responda por voz se preferir (o Fred usa o Whisper). A skill ouve tudo e devolve a lista de itens
-  pra você confirmar antes de escrever.
+- Responda por voz se preferir (dá pra ditar com o Whisper). A skill ouve tudo e devolve a lista de
+  itens pra você confirmar antes de escrever.
 - "Não sei" é resposta válida. Vira pergunta nos Pendentes, com a pista de onde achar.
 - Feche os CVs na hora de escrever o Confirmado. A skill vai pedir. É de propósito: copiar traz o
   exagero junto.
@@ -62,7 +63,7 @@ faz o papel do `nucleo.md`.
   não. A skill troca por proporção, contagem ou descrição e anota em "O que eu não digo".
 - Quebre em 2 sessões se cansar. A skill salva a cada bloco.
 
-## O mínimo pra conversa individual com o Fred
+## O mínimo pra conversa individual da mentoria
 
 "Quem sou" com pretensão em faixa e moeda; 5 itens no Confirmado das 2 experiências mais recentes,
 com data; 10 itens nos Pendentes com fonte e marca; todos os CVs listados nas Referências. Mais

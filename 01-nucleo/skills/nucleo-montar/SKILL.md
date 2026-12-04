@@ -1,6 +1,6 @@
 ---
 name: nucleo-montar
-description: Monta o Núcleo (documento pessoal de carreira da mentoria Rebase) por entrevista, uma pergunta por vez, e salva em nucleo.md. Use sempre que a pessoa disser "montar meu núcleo", "começar o núcleo", "criar meu núcleo", "tarefa do núcleo", "fonte da verdade da minha carreira", "preencher o quem sou", "escrever o confirmado", ou chamar /nucleo-montar. Também quando ela quiser retomar um Núcleo já começado ("continuar meu núcleo", "revisar meu núcleo antes de mandar pro Fred"). Se ela só quer extrair afirmações de CVs antigos, a skill nucleo-pendentes faz isso; se quer validar um item ou puxar número de um bullet, é a nucleo-validar; se quer comparar uma vaga, é a nucleo-vaga.
+description: Monta o Núcleo (documento pessoal de carreira da mentoria Rebase) por entrevista, uma pergunta por vez, e salva em nucleo.md. Use sempre que a pessoa disser "montar meu núcleo", "começar o núcleo", "criar meu núcleo", "tarefa do núcleo", "fonte da verdade da minha carreira", "preencher o quem sou", "escrever o confirmado", ou chamar /nucleo-montar. Também quando ela quiser retomar um Núcleo já começado ("continuar meu núcleo", "revisar meu núcleo antes de entregar"). Se ela só quer extrair afirmações de CVs antigos, a skill nucleo-pendentes faz isso; se quer validar um item ou puxar número de um bullet, é a nucleo-validar; se quer comparar uma vaga, é a nucleo-vaga.
 ---
 
 # /nucleo-montar · entrevista pra montar o Núcleo
@@ -16,7 +16,7 @@ junto; a pessoa lembrar e dizer com as próprias palavras é o método. Você fa
 responde, você registra do jeito que ela disse. Quem decide o que é verdade é ela.
 
 Antes de começar, leia `references/guia-do-nucleo.md`: as seções 2, 4 e 5 são obrigatórias (as 3
-partes, as perguntas que puxam o número, mérito) e a seção 10 tem o que o Fred acrescentou na aula.
+partes, as perguntas que puxam o número, mérito) e a seção 10 tem os acréscimos da aula.
 O template está em `assets/template-nucleo.md`.
 
 ## Como entrevistar
@@ -129,8 +129,8 @@ CVs listados.
 
 Diga onde o arquivo está (caminho completo), quantos itens tem no Confirmado e nos Pendentes, e o
 que ficou faltando do mínimo. Próximos passos, em uma linha cada:
-- colar o conteúdo no Notion ou Google Doc e mandar o link por DM pro Fred e pro Gabs (no canal da
-  turma não; é pessoal);
+- guardar o `nucleo.md` no projeto dela e, se ela quiser, colar o conteúdo num Notion ou num Google
+  Doc dela; na hora de entregar, seguir o combinado da mentoria (é documento pessoal);
 - `/nucleo-validar` pra ir subindo os Pendentes, começando pelos de risco 1;
 - `/nucleo-vaga` quando aparecer uma vaga: ela puxa quais Pendentes validar primeiro.
 

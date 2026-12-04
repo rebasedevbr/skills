@@ -1,6 +1,6 @@
 # Guia do Núcleo · monte o seu em 2 ou 3 horas
 
-Cópia do guia entregue à turma da Rebase (Fred e Gabs, outubro de 2026). Esta é a referência completa das regras. A skill resume; em dúvida, vale o que está aqui.
+Cópia do guia da mentoria Rebase (outubro de 2026). Esta é a referência completa das regras. A skill resume; em dúvida, vale o que está aqui.
 
 Se você quer pular para a parte prática, usar IA para te ajudar, ver um template, um exemplo e começar o seu documento de Núcleo o quanto antes, pule para os tópicos 6 e 7.
 
@@ -49,17 +49,17 @@ Exemplos no formato certo:
 
 | afirmação | número | data | origem do exemplo |
 | --- | --- | --- | --- |
-| Reescrevi batch jobs em AWS Lambda, Step Functions e Spark, de 6 horas pra 35 minutos | antes e depois | 07/10/2026 | exemplo real, do Núcleo do Fred |
-| Virei líder do time de integrações (5 devs) 4 meses depois de entrar no projeto | contagem e prazo | 07/10/2026 | exemplo real, do Núcleo do Fred |
-| Fiz eu mesmo 2 releases do framework quando quem sabia fazer estava saindo; o processo era manual e levava pelo menos 1 dia | contagem e duração | 15/10/2026 | exemplo real, do Núcleo do Fred |
-| Liderei a migração do front de Angular pra React | sem número, e tudo bem | 07/10/2026 | exemplo real, do Núcleo do Fred |
+| Reescrevi batch jobs em AWS Lambda, Step Functions e Spark, de 6 horas pra 35 minutos | antes e depois | 07/10/2026 | exemplo real, de um Núcleo |
+| Virei líder do time de integrações (5 devs) 4 meses depois de entrar no projeto | contagem e prazo | 07/10/2026 | exemplo real, de um Núcleo |
+| Fiz eu mesmo 2 releases do framework quando quem sabia fazer estava saindo; o processo era manual e levava pelo menos 1 dia | contagem e duração | 15/10/2026 | exemplo real, de um Núcleo |
+| Liderei a migração do front de Angular pra React | sem número, e tudo bem | 07/10/2026 | exemplo real, de um Núcleo |
 | Fiquei no rodízio de on-call 1 semana a cada 6, por 2 anos | contagem e prazo | 16/10/2026 | exemplo fictício |
 
 Dentro do Confirmado, 2 blocos pequenos ajudam muito.
 
-**Lacunas que eu assumo.** O que você não tem, escrito com honestidade. Exemplo real, do Núcleo do Fred: "não tenho RAG nem agente construído". Escrever isso impede que um CV futuro invente, e já deixa pronta a resposta da entrevista.
+**Lacunas que eu assumo.** O que você não tem, escrito com honestidade. Exemplo real, de um Núcleo: "não tenho RAG nem agente construído". Escrever isso impede que um CV futuro invente, e já deixa pronta a resposta da entrevista.
 
-**O que eu não digo.** Nome de cliente, nome de colega, coisa sob confidencialidade, número que não ajuda. Exemplo real, do Núcleo do Fred: "foram mais de 60 1:1s; número irrelevante, não citar". Outro: o nome de um cliente famoso de um emprego anterior vira "eventos muito grandes de marcas conhecidas".
+**O que eu não digo.** Nome de cliente, nome de colega, coisa sob confidencialidade, número que não ajuda. Exemplo real, de um Núcleo: "foram mais de 60 1:1s; número irrelevante, não citar". Outro: o nome de um cliente famoso de um emprego anterior vira "eventos muito grandes de marcas conhecidas".
 
 ### O número sensível
 
@@ -77,11 +77,11 @@ Um item dos Pendentes tem 3 destinos: sobe pro Confirmado (com data), é corrigi
 
 | afirmação | fonte | marca | o que aconteceu | origem do exemplo |
 | --- | --- | --- | --- | --- |
-| "Removi cerca de 50 hosts" na migração de infra | todos os CVs | repete muito | segue nos Pendentes: aparecer em todos os CVs só mostra que foi copiado | exemplo real, do Núcleo do Fred |
-| Anos liderando time: "4+", "7+", "4.5", "almost 5" | 4 CVs diferentes | conflito | segue nos Pendentes: fixar a conta uma vez | exemplo real, do Núcleo do Fred |
-| Time em "USA and Finland" | 1 CV | só numa fonte | corrigido: era Filipinas, Finlândia foi engano | exemplo real, do Núcleo do Fred |
-| "Regularly requested to review core and release pull requests" | CVs já enviados | só numa fonte | corrigido: era CODEOWNER, mas revisava de fato os PRs do time interno; a frase antiga saiu de uso | exemplo real, do Núcleo do Fred |
-| Inglês: nenhum nível formal, 3 justificativas diferentes nos CVs | 3 CVs | conflito | segue nos Pendentes: o método recomenda ter o nível | exemplo real, do Núcleo do Fred |
+| "Removi cerca de 50 hosts" na migração de infra | todos os CVs | repete muito | segue nos Pendentes: aparecer em todos os CVs só mostra que foi copiado | exemplo real, de um Núcleo |
+| Anos liderando time: "4+", "7+", "4.5", "almost 5" | 4 CVs diferentes | conflito | segue nos Pendentes: fixar a conta uma vez | exemplo real, de um Núcleo |
+| Time em "USA and Finland" | 1 CV | só numa fonte | corrigido: era Filipinas, Finlândia foi engano | exemplo real, de um Núcleo |
+| "Regularly requested to review core and release pull requests" | CVs já enviados | só numa fonte | corrigido: era CODEOWNER, mas revisava de fato os PRs do time interno; a frase antiga saiu de uso | exemplo real, de um Núcleo |
+| Inglês: nenhum nível formal, 3 justificativas diferentes nos CVs | 3 CVs | conflito | segue nos Pendentes: o método recomenda ter o nível | exemplo real, de um Núcleo |
 
 Repare no 4º: a correção trouxe a palavra certa, além do fato. "Revisor do core" e "revisava os PRs do meu time" aguentam perguntas bem diferentes numa entrevista.
 
@@ -91,8 +91,8 @@ Entra o que é grande demais ou muda de jeito diferente: os CVs que você já ma
 
 | o quê | onde | origem do exemplo |
 | --- | --- | --- |
-| Narrativa de como entrei, subi e saí da última empresa | um doc à parte, linkado | exemplo real, do Núcleo do Fred |
-| Documentos gerados ou revisados com IA (dossiê de carreira, resumo) | linkados, marcados "não verificado" | exemplo real, do Núcleo do Fred |
+| Narrativa de como entrei, subi e saí da última empresa | um doc à parte, linkado | exemplo real, de um Núcleo |
+| Documentos gerados ou revisados com IA (dossiê de carreira, resumo) | linkados, marcados "não verificado" | exemplo real, de um Núcleo |
 | Pasta com os 7 CVs que mandei em 2026 | link do Drive | exemplo fictício |
 | Postmortems que escrevi e que são públicos | links da status page | exemplo fictício |
 
@@ -125,7 +125,7 @@ Junte tudo que você já escreveu sobre a sua carreira, num lugar só:
 
 Liste cada fonte nas Referências, com o link, e dê um nome curto pra cada uma ("CV Empresa X 03/2026", "CV genérico v2", "LinkedIn"). Você vai usar esse nome na coluna de fonte.
 
-No caso do Fred foram 14 CVs, um dossiê de carreira, páginas de entrevista e o site. Quanto mais fontes, mais conflito aparece, e conflito é exatamente o que você quer achar agora, em casa.
+Num caso real foram 14 CVs, um dossiê de carreira, páginas de entrevista e o site. Quanto mais fontes, mais conflito aparece, e conflito é exatamente o que você quer achar agora, em casa.
 
 ### Passo 2 · Preencher o "Quem sou" (10 min)
 
@@ -145,7 +145,7 @@ Em cada afirmação, procure 3 marcas:
 | só numa fonte | apareceu uma vez e nunca mais | o maior risco de ter sido inventada ou inflada |
 | número absoluto | receita, custo, salário, preço de cliente | separe e, por padrão, não use |
 
-Vale anotar uma 4ª, informal: advérbio onde devia ter número ("significativamente", "melhorias de performance"). É o erro 01 da aula 1, e cada um vira uma pergunta da seção 4.
+Vale anotar uma 4ª, informal: advérbio onde devia ter número ("significativamente", "melhorias de performance"). É um erro clássico, e cada um vira uma pergunta da seção 4.
 
 E uma 5ª, pra não sobrar afirmação sem marca: **bate**, a afirmação é igual em todas as fontes e não tem número absoluto nem advérbio. Ela continua nos Pendentes: bater entre cópias não prova nada.
 
@@ -226,9 +226,9 @@ Se nem isso dá, o item vai pros Pendentes como pergunta: "descobrir quanto". Mu
 
 O deploy caiu de 25 pra 4 minutos e você era 1 de 6 no time. O número é do time; o que você pode reivindicar sem mentir é a sua parte nele, contada com o verbo certo. "A gente migrou" vira "eu migrei" só quando foi você quem tocou; se você decidiu, priorizou ou revisou, o verbo é esse.
 
-Um exemplo real, do Núcleo do Fred: as releases do framework que deixaram o build cerca de 60% mais rápido foram implementadas pelo time; a parte dele foi definir o roadmap e as prioridades, revisar o trabalho e pedir medição de antes e depois, e é assim que entra no CV ("the team shipped", "under my leadership").
+Um exemplo real, de um Núcleo: as releases do framework que deixaram o build cerca de 60% mais rápido foram implementadas pelo time; a parte da pessoa foi definir o roadmap e as prioridades, revisar o trabalho e pedir medição de antes e depois, e é assim que entra no CV ("the team shipped", "under my leadership").
 
-Por enquanto, a gente recomenda anotar em cada item do Confirmado o que foi seu, numa coluna própria. A aula 2 abre esse tema inteiro.
+Por enquanto, a gente recomenda anotar em cada item do Confirmado o que foi seu, numa coluna própria. O mérito, quanto do número é seu, se aprofunda quando você for validar os Pendentes: é lá que cada afirmação ganha o verbo certo e a sua parte fica explícita.
 
 ---
 
@@ -268,7 +268,7 @@ Depois, copie a tabela pros Pendentes e confira 3 ou 4 linhas contra o CV origin
 
 ### Prompt 2 · Comparar uma vaga com o seu Núcleo
 
-Este é o uso do dia a dia, a partir da semana que vem. Ele resolve o problema da aula 1: a IA que só tem o seu CV acha que você não tem uma tecnologia que você tem, porque o CV é um recorte. O Núcleo é tudo que você já fez.
+Este é o uso do dia a dia, a partir da semana que vem. Ele resolve um problema conhecido: a IA que só tem o seu CV acha que você não tem uma tecnologia que você tem, porque o CV é um recorte. O Núcleo é tudo que você já fez.
 
 ```
 Abaixo estão 2 textos: a descrição de uma vaga e o meu Núcleo. O Núcleo é o meu perfil, em 3 partes:
@@ -398,19 +398,19 @@ Empresa: Lojão Digital (e-commerce, fictícia) · cargo: Backend Engineer · pe
 - [ ] Os Pendentes estão ordenados por risco, com o que já foi enviado no topo.
 - [ ] Por padrão, nenhum valor de receita, custo ou preço de cliente.
 - [ ] Todos os CVs que você achou estão nas Referências.
-- [ ] O link está compartilhado com o Fred e o Gabs (permissão de leitura basta).
+- [ ] O documento está pronto pra entregar, do jeito combinado na mentoria (permissão de leitura basta).
 
 ---
 
 ## 9. Como entregar e o que acontece depois
 
-Mande o link do seu Notion ou Google Doc por DM no Slack, pro Fred e pro Gabs. No canal da turma, não: é coisa pessoal sua.
+O Núcleo fica com você, no seu projeto ou num documento seu. Quando for entregar, siga o combinado da mentoria: é coisa pessoal sua e não vai pra canal público.
 
-Com o Núcleo começado, a aula 2 rende mais pra você.
+Com o Núcleo começado, você já tem com o que trabalhar: dá pra validar os Pendentes um a um e comparar vagas com o que você de fato fez.
 
-Antes disso, cada um tem uma conversa individual de 45 minutos com o Fred, marcada pelo cal.com dele. A conversa usa o que você tiver feito, então vale marcar depois de chegar pelo menos no mínimo da seção 3.
+Antes disso, cada um tem uma conversa individual de 45 minutos na mentoria. A conversa usa o que você tiver feito, então vale marcá-la depois de chegar pelo menos no mínimo da seção 3.
 
-Na aula 2, a gente abre os Pendentes de alguém da turma ao vivo e mostra qual afirmação não deveria ir pra uma entrevista. O voluntário é combinado antes, por DM; ninguém é exposto de surpresa. E a pergunta que ficou da aula 1 volta: o número do time é seu?
+E volta a pergunta do mérito: o número do time é seu?
 
 Depois da primeira montagem, o Núcleo anda aos poucos, em blocos pequenos puxados pela vaga da vez:
 
@@ -421,19 +421,19 @@ Depois da primeira montagem, o Núcleo anda aos poucos, em blocos pequenos puxad
 
 ---
 
-## 10. O que o Fred acrescentou na aula (2026-10-22)
+## 10. Acréscimos da aula (2026-10-22)
 
 Coisas ditas ao vivo que o guia não tem escrito. Anotadas pela Rebase a partir da gravação.
 
-- **Tamanho.** O CV do Fred tem cerca de 50 linhas; o Núcleo dele, 587. Menos de 10% do Núcleo vai pra um CV. É pra ser grande mesmo: ele cresce todo dia.
+- **Tamanho.** Num exemplo real, o CV tem cerca de 50 linhas e o Núcleo, 587. Menos de 10% do Núcleo vai pra um CV. É pra ser grande mesmo: ele cresce todo dia.
 - **Peças de Lego.** Cada item é curto e atômico, não depende de outro. Depois você encaixa as peças pra contar a história de cada vaga, formulário ou entrevista.
-- **Linha do tempo.** O Núcleo do Fred tem uma seção só com datas e cargos de cada empresa, a fonte única. Quando o blog ou um CV antigo diz outro mês, vale a linha do tempo.
-- **Projetos à parte.** Projeto paralelo entra com a mesma estrutura da experiência. Exemplo do Fred: o Rebase Jobs, com os itens de IA que o emprego não tinha.
+- **Linha do tempo.** O Núcleo tem uma seção só com datas e cargos de cada empresa, a fonte única. Quando o blog ou um CV antigo diz outro mês, vale a linha do tempo.
+- **Projetos à parte.** Projeto paralelo entra com a mesma estrutura da experiência. Exemplo: o Rebase Jobs, com os itens de IA que o emprego não tinha.
 - **Comece pelo CV atual.** A primeira versão sai do CV que você tem hoje, tudo em Pendentes, e você vai confirmando item a item. Depois o LinkedIn, que às vezes está melhor que o CV. Primeira versão quase igual ao CV é normal.
 - **Onde achar fato que a memória perdeu.** Jira, Linear, GitHub: peça pra IA extrair as tasks e os PRs do último ano ou dois. Um CV de 8 anos atrás tem mais detalhe da empresa de 8 anos atrás do que o CV de hoje.
 - **Número aproximado vale.** "Contratei 10 ou 12 pessoas": ninguém roda auditoria pra saber se foram 10 ou 12. O que não pode é não ter a história por trás.
 - **Data do item.** Pode ser a data em que aconteceu ou a data em que você confirmou.
-- **Confirmar com quem estava lá.** O 65% da migração de cloud do Fred era projeção; virou Confirmado depois que ele perguntou ao CTO que ficou.
+- **Confirmar com quem estava lá.** O 65% de uma migração de cloud era projeção; virou Confirmado depois de perguntar ao CTO que ficou.
 - **Pergunte os números pro seu líder, agora.** Empresa de média pra boa gosta de dev interessado em impacto. E comece a medir antes e depois de cada tarefa (tempo de carga, score de acessibilidade, SEO, falhas por execução).
 - **Pegue a bucha.** Problema difícil resolvido é história boa pra contar depois. Mesmo que a sua parte tenha sido achar as pessoas certas.
 - **Nome de pessoa e número de cliente ficam de fora**, mesmo dentro do Núcleo, por regra.

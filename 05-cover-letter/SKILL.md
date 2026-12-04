@@ -39,7 +39,7 @@ Muitas vezes o formulário não tem campo de cover letter, e uma pergunta faz es
 ## O que você precisa passar
 
 1. **A descrição da vaga** (com o link) e o nome da empresa.
-2. **O CV da vaga** (a saída da skill cv-por-vaga, em `../02-cv-por-vaga/`) e o **Núcleo inteiro** (colado ou o link, por exemplo um link do Notion). A evidência da cover letter sai do que está Confirmado no Núcleo; a IA usa essa parte como fonte da verdade, e você não precisa recortá-la. Se você passar um link e a IA não conseguir abrir, ela pede o conteúdo colado.
+2. **O CV da vaga** (a saída da skill cv-por-vaga, em `../04-cv-por-vaga/`) e o **Núcleo inteiro** (colado ou o link do seu documento, se você mantém o Núcleo num Notion ou num Google Doc seus). A evidência da cover letter sai do que está Confirmado no Núcleo; a IA usa essa parte como fonte da verdade, e você não precisa recortá-la. Se você passar um link e a IA não conseguir abrir, ela pede o conteúdo colado.
 3. **Algo específico sobre a empresa que você realmente leu ou usou:** o produto, um post do blog de engenharia, uma decisão técnica pública, uma palestra, o repositório. Uma ou duas frases suas bastam. A IA não inventa admiração: se faltar, ela pergunta, ou pesquisa e cita a fonte quando tiver acesso à web.
 4. **O canal e o destinatário:** formulário, e-mail ou mensagem direta, o nome da pessoa se você tem, e se é uma indicação.
 5. **Opcional:** o contexto que o CV não mostra (por que esta vaga agora, mudança de rota, fuso e sobreposição de horário, "contractor ou EOR").
@@ -50,7 +50,7 @@ Muitas vezes o formulário não tem campo de cover letter, e uma pergunta faz es
 2. **A evidência, com número** (2 ou 3 frases). Uma experiência do Confirmado que responde ao requisito principal da vaga, com o que você decidiu e o resultado. A cover letter conta o contexto e o porquê de um bullet que o CV não tem espaço para explicar, em vez de repetir o bullet.
 3. **O fechamento** (1 ou 2 frases). Depende do canal:
    - **Formulário ou campo de cover letter:** diga, numa frase simples, o que você quer fazer lá ("I'd like to do that work for one of your teams.") e agradeça ("Thanks for reading").
-   - **Mensagem direta ao hiring manager ou a quem pode indicar:** cabe um convite leve no fim: "I'd welcome the conversation." Na indicação, o pedido é direto: se a pessoa pode te indicar.
+   - **Mensagem direta ao hiring manager ou a quem pode indicar:** o fechamento é o último fato concreto, sem convite a conversa e sem pedido de call: o que você quer fazer lá, com o fuso ou o contrato se couber. Na indicação, o pedido é direto: se a pessoa pode te indicar.
    - Nos dois casos, vale incluir sobreposição de horário e modelo de contratação (contractor ou EOR) quando ajuda, numa frase factual.
 
 Abertura e assinatura são curtas e simples: um cumprimento com o nome da pessoa (ou "Hi team" quando não há nome), e pode abrir se apresentando numa linha ("Hi, I'm Rebeca, a backend engineer in Brazil since 2019."). A assinatura leva o nome e, na mensagem direta, o LinkedIn.
@@ -73,7 +73,7 @@ A IA confere cada ponto e diz o que encontrou. Recomendo que você leia a cover 
 - **Não espelha a vaga.** Sem frases copiadas da descrição, sem lista de requisitos com "I have".
 - **Anti-IA.** Sem abertura de modelo ("I am writing to express my interest in..."), sem "passionate", "excited to leverage", "dynamic", "fast-paced", "results-driven", "proven track record" e sem sequências de três adjetivos. Evite também usar travessão no texto, porque ele aparece muito em texto gerado.
 - **Curta.** Dentro do tamanho do canal. Cada frase tem uma função; o que não tem sai.
-- **Fechamento certo pro canal.** No formulário ou no campo de cover letter, fecha com o que a pessoa quer fazer lá e "Thanks for reading". Na pergunta, a última frase amarra a resposta. Na mensagem direta, o convite leve "I'd welcome the conversation."
+- **Fechamento certo pro canal.** No formulário ou no campo de cover letter, fecha com o que a pessoa quer fazer lá e "Thanks for reading". Na pergunta, a última frase amarra a resposta. Na mensagem direta, fecha no último fato concreto, sem convite a conversa nem pedido de call; se o canal é uma indicação, o pedido de indicação é direto.
 - **Tom certo.** Direto e caloroso, em inglês simples, sem bajulação e sem pedir desculpa pelo inglês ou por morar no Brasil. Para empresa americana pequena, mais informal; para empresa grande, um pouco mais reservado.
 - **Compatível.** A cover letter, o CV da vaga e o LinkedIn contam a mesma história, com os mesmos números e datas.
 - **Sem pretensão salarial e sem dados sensíveis**, a menos que o formulário peça. Receita e custo absolutos ficam de fora.
