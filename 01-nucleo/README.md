@@ -13,26 +13,30 @@ palavras, número só quando você sustenta, e quem decide o que é verdade é v
 
 ## Instalar
 
-As skills são pastas com um `SKILL.md`. Funcionam no Claude Code e em qualquer agente que leia
-esse formato.
+Este material agora vive no repositório [rebasedevbr/skills](https://github.com/rebasedevbr/skills),
+na pasta `01-nucleo/`. As skills são pastas com um `SKILL.md`. Funcionam no Claude Code e em
+qualquer agente que leia esse formato.
 
 1. Clone o repositório (é público, não precisa de convite):
 
    ```bash
-   git clone https://github.com/rebasedevbr/nucleo.git
+   git clone https://github.com/rebasedevbr/skills.git
    ```
 
 2. Crie uma pasta pro seu Núcleo, por exemplo `~/meu-nucleo/`, e coloque os seus CVs, o PDF do
    LinkedIn e o que mais tiver numa subpasta `fontes/`.
-3. Copie as 4 pastas de `skills/` pra `~/meu-nucleo/.claude/skills/` (só nesse projeto) ou pra
-   `~/.claude/skills/` (em qualquer pasta):
+3. Copie as 4 pastas de `01-nucleo/skills/` pra `~/meu-nucleo/.claude/skills/` (só nesse projeto)
+   ou pra `~/.claude/skills/` (em qualquer pasta):
 
    ```bash
    mkdir -p ~/meu-nucleo/.claude/skills
-   cp -R nucleo/skills/* ~/meu-nucleo/.claude/skills/
+   cp -R skills/01-nucleo/skills/* ~/meu-nucleo/.claude/skills/
    ```
 
 4. Abra o Claude Code dentro de `~/meu-nucleo/` e chame `/nucleo-montar`.
+
+Se você vai seguir até o CV por vaga e a cover letter, o [README da raiz](../README.md) monta um
+projeto só com as três etapas.
 
 O Núcleo fica em `~/meu-nucleo/nucleo.md`. Quando for entregar, cole o conteúdo no Notion ou num
 Google Doc e mande o link por DM pro Fred e pro Gabs. No canal da turma não: é coisa pessoal sua.

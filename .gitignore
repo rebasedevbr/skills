@@ -1,0 +1,14 @@
+# macOS / editores
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# segredos
+.env
+.env.*
+
+# material pessoal de quem trabalha dentro do clone
+nucleo.md
+fontes/
