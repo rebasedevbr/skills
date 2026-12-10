@@ -196,7 +196,11 @@ usou, escrita como na vaga.
 
 - **Tamanho:** o ideal são 2 páginas. Pleno de 1 a 2; sênior 2, e 3 só se a experiência justificar,
   sem crescer o CV à toa. Na Europa pode chegar a 4. A primeira página precisa convencer sozinha.
-  Para caber, corte os bullets mais fracos antes de reduzir a fonte.
+  Se passou do tamanho, corte os bullets mais fracos antes de reduzir a fonte. **Sênior:** mire em 2
+  páginas quase cheias. Se a segunda ficar com menos de metade, use o espaço com o que responde à
+  vaga, na versão por vaga, ou ao Alvo e às vagas modelo, no CV base (resultados com número, bullets
+  de cargos relevantes que foram cortados, projetos ligados à stack), nunca com conteúdo só pra
+  encher.
 - Escreva no Google Docs ou no Word e exporte em PDF com texto selecionável. Página Letter, margens
   entre 0,5" e 0,75".
 - Uma fonte só (Calibri, Arial, Inter ou Lato), corpo entre 10,5 e 11 pt, texto preto ou cinza bem
