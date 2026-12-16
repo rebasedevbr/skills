@@ -63,7 +63,7 @@ Dentro do Confirmado, 2 blocos pequenos ajudam muito.
 
 ### O número sensível
 
-A gente recomenda deixar receita, custo e preço de cliente em valor absoluto fora até do Núcleo, mas quem decide é você. Se você sabe que pode expor o número, ele fica, inclusive em valor absoluto. Se sabe que é privado ou confidencial, ele sai e entram no lugar proporção ("de 25 min pra 4 min", "3x mais rápido", "65% menos custo"), contagem ("40 serviços", "time de 6", "12 clientes") ou preço público (o plano que está no site da empresa). Na dúvida, fica de fora.
+A gente recomenda deixar receita, custo e preço de cliente em valor absoluto fora até do Núcleo, mas quem decide é você. Se você sabe que pode expor o número, ele fica, inclusive em valor absoluto. Se sabe que é privado ou confidencial, ele sai e entram no lugar relativo, proporção ("de 25 min pra 4 min", "3x mais rápido", "65% menos custo"), contagem ("40 serviços", "time de 6", "12 clientes") ou preço público (o plano que está no site da empresa). Na dúvida, fica de fora.
 
 A exceção é a sua pretensão salarial: a faixa que você quer e em que moeda. Ela entra, porque é dela que sai o seu alvo. O salário atual é opcional; registre se ajudar você a fazer a conta.
 

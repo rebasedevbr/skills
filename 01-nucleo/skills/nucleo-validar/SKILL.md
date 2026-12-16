@@ -56,9 +56,9 @@ Uma pergunta por vez. Curta. Espere.
 - **Número sensível** (receita, custo, preço de cliente em valor absoluto): a recomendação é deixar de
   fora, e quem decide é a pessoa. Pergunte se ela sabe que pode expor aquele número. Se ela sabe que
   pode, ele fica, inclusive em valor absoluto. Se ela sabe que é privado ou confidencial, troque por
-  proporção ("de 25 pra 4 min", "65% menos custo"), contagem ("12 clientes") ou número público. Na
-  dúvida, fica de fora. Quando algo sair, registre em "O que eu não digo" o que ficou de fora e por
-  quê. Exceção: a pretensão salarial, que mora em "Quem sou".
+  relativo, proporção ("de 25 pra 4 min", "65% menos custo"), contagem ("12 clientes") ou número
+  público. Na dúvida, fica de fora. Quando algo sair, registre em "O que eu não digo" o que ficou de
+  fora e por quê. Exceção: a pretensão salarial, que mora em "Quem sou".
 - **Nome de pessoa e de cliente** vira descrição ("um cliente grande do varejo", "o CTO da época").
 - **Palavra certa.** "Revisor do core" e "revisava os PRs do meu time" aguentam perguntas diferentes.
   Quando a correção for de palavra, anote a troca: a frase antiga sai de uso.

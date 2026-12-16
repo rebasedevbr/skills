@@ -36,8 +36,9 @@ O template está em `assets/template-nucleo.md`.
 - **Número sensível: a recomendação é deixar de fora, e quem decide é a pessoa.** Para receita, custo
   e preço de cliente em valor absoluto, pergunte se ela sabe que pode expor aquele número. Se ela sabe
   que pode, ele fica, inclusive em valor absoluto. Se ela sabe que é privado ou confidencial, ele sai e
-  vira proporção, contagem ou preço público. Na dúvida, fica de fora. Nome de colega e de cliente viram
-  descrição genérica. Quando algo sair, registre em "O que eu não digo" o que ficou de fora e por quê.
+  vira relativo, proporção, contagem ou preço público. Na dúvida, fica de fora. Nome de colega e de
+  cliente viram descrição genérica. Quando algo sair, registre em "O que eu não digo" o que ficou de
+  fora e por quê.
 - **Todo item em "eu" e com data** (a de hoje, ou a do fato se ela souber).
 - **Resposta longa ou por voz:** deixe a pessoa falar tudo, depois devolva a lista de itens que você
   entendeu e confirme antes de escrever. Nada entra no arquivo sem ela ver.
