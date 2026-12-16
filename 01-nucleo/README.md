@@ -59,8 +59,11 @@ faz o papel do `nucleo.md`.
 - Feche os CVs na hora de escrever o Confirmado. A skill vai pedir. É de propósito: copiar traz o
   exagero junto.
 - Número aproximado com "cerca de" vale, desde que você saiba contar a história por trás.
-- Receita, custo e preço de cliente em valor absoluto não entram. Nome de colega e de cliente também
-  não. A skill troca por proporção, contagem ou descrição e anota em "O que eu não digo".
+- Receita, custo e preço de cliente em valor absoluto: a recomendação é deixar de fora, e quem decide
+  é você. Se você sabe que pode expor o número, ele fica, inclusive em valor absoluto. Se sabe que é
+  privado ou confidencial, ele sai e vira proporção, contagem ou preço público. Na dúvida, fica de
+  fora. Nome de colega e de cliente não entram. A skill troca o que sai por proporção, contagem ou
+  descrição e anota em "O que eu não digo".
 - Quebre em 2 sessões se cansar. A skill salva a cada bloco.
 
 ## O mínimo pra conversa individual da mentoria

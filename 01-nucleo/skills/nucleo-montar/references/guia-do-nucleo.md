@@ -36,7 +36,7 @@ Antes das 3 partes, o template tem um bloco curto chamado "Quem sou": cargo que 
 
 Entra o que você consegue explicar em detalhe se alguém perguntar "como você mediu?" ou "o que exatamente foi seu?". Cada item com a data em que você confirmou. Também entra o que você publicou com o próprio nome e revisou (site pessoal, um LinkedIn que você já conferiu linha por linha).
 
-Fica de fora o que "parece certo" mas você não conferiu, o que só está num CV antigo e número absoluto sensível (logo abaixo).
+Fica de fora o que "parece certo" mas você não conferiu e o que só está num CV antigo. O número absoluto sensível tem regra própria (logo abaixo).
 
 Uma afirmação por linha. Um item é um fato, do tamanho que cabe numa pergunta de entrevista:
 
@@ -63,7 +63,7 @@ Dentro do Confirmado, 2 blocos pequenos ajudam muito.
 
 ### O número sensível
 
-Por padrão, a gente recomenda deixar fora até do Núcleo: receita, custo e preço de cliente em valor absoluto. No lugar, entram proporção ("de 25 min pra 4 min", "3x mais rápido", "65% menos custo"), contagem ("40 serviços", "time de 6", "12 clientes") e preço público (o plano que está no site da empresa).
+A gente recomenda deixar receita, custo e preço de cliente em valor absoluto fora até do Núcleo, mas quem decide é você. Se você sabe que pode expor o número, ele fica, inclusive em valor absoluto. Se sabe que é privado ou confidencial, ele sai e entram no lugar proporção ("de 25 min pra 4 min", "3x mais rápido", "65% menos custo"), contagem ("40 serviços", "time de 6", "12 clientes") ou preço público (o plano que está no site da empresa). Na dúvida, fica de fora.
 
 A exceção é a sua pretensão salarial: a faixa que você quer e em que moeda. Ela entra, porque é dela que sai o seu alvo. O salário atual é opcional; registre se ajudar você a fazer a conta.
 
@@ -143,7 +143,7 @@ Em cada afirmação, procure 3 marcas:
 | --- | --- | --- |
 | conflito | as fontes dizem coisas diferentes sobre o mesmo fato | time de 4 num CV, de 8 em outro, de 12 num terceiro |
 | só numa fonte | apareceu uma vez e nunca mais | o maior risco de ter sido inventada ou inflada |
-| número absoluto | receita, custo, salário, preço de cliente | separe e, por padrão, não use |
+| número absoluto | receita, custo, salário, preço de cliente | separe e use só se você sabe que pode expor; na dúvida, não use |
 
 Vale anotar uma 4ª, informal: advérbio onde devia ter número ("significativamente", "melhorias de performance"). É um erro clássico, e cada um vira uma pergunta da seção 4.
 
@@ -396,7 +396,7 @@ Empresa: Lojão Digital (e-commerce, fictícia) · cargo: Backend Engineer · pe
 - [ ] Os itens do Confirmado foram escritos agora, da memória, e não copiados de CV.
 - [ ] Todo item dos Pendentes tem fonte e marca.
 - [ ] Os Pendentes estão ordenados por risco, com o que já foi enviado no topo.
-- [ ] Por padrão, nenhum valor de receita, custo ou preço de cliente.
+- [ ] Valor de receita, custo ou preço de cliente só ficou onde você sabe que pode expor; na dúvida, ficou de fora.
 - [ ] Todos os CVs que você achou estão nas Referências.
 - [ ] O documento está pronto pra entregar, do jeito combinado na mentoria (permissão de leitura basta).
 

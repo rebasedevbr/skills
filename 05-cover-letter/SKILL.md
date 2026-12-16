@@ -80,7 +80,7 @@ A IA confere cada ponto e diz o que encontrou. Recomendo que você leia a cover 
 - **Fechamento certo pro canal.** No formulário ou no campo de cover letter, fecha com o que a pessoa quer fazer lá e "Thanks for reading". Na pergunta, a última frase amarra a resposta. Na mensagem direta, fecha no último fato concreto, sem convite a conversa nem pedido de call; se o canal é uma indicação, o pedido de indicação é direto.
 - **Tom certo.** Direto e caloroso, em inglês simples, sem bajulação e sem pedir desculpa pelo inglês ou por morar no Brasil. Para empresa americana pequena, mais informal; para empresa grande, um pouco mais reservado.
 - **Compatível.** A cover letter, o CV da vaga e o LinkedIn contam a mesma história, com os mesmos números e datas.
-- **Sem pretensão salarial e sem dados sensíveis**, a menos que o formulário peça. Receita e custo absolutos ficam de fora.
+- **Sem pretensão salarial e sem dados sensíveis**, a menos que o formulário peça. Receita, custo e preço de cliente em valor absoluto só entram se você sabe que pode expor o número; se é privado ou confidencial, vire proporção, contagem ou preço público, e na dúvida deixe de fora.
 - **Nome e destinatário certos.** O nome da empresa e o da pessoa estão corretos e iguais em todo o texto. Esse é o erro mais comum de cover letter reaproveitada.
 
 ## O que a IA deve evitar
