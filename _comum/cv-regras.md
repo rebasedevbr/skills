@@ -133,8 +133,9 @@ O "antes" dos dois é verdade e não prova nada. O número transforma a afirmaç
 
 ## Números sensíveis
 
-- Receita e custo em valor absoluto ficam de fora. No lugar, comparações, números relativos, contagens
-  e preços públicos: "cut cloud cost by 30%".
+- Receita, custo e preço de cliente em valor absoluto: se você sabe que pode expor o número, ele fica,
+  inclusive em valor absoluto. Se sabe que é privado ou confidencial, ele sai e vira comparação, número
+  relativo, contagem ou preço público: "cut cloud cost by 30%". Na dúvida, fica de fora.
 - Salário atual e pretensão salarial não entram no CV.
 
 ## Seis padrões de escrita

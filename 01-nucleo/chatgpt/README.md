@@ -27,4 +27,5 @@ O ChatGPT não guarda o seu Núcleo entre conversas. O jeito que funciona:
   documento. Você cola. Nada entra sem você ver.
 
 As regras são as mesmas das skills: uma pergunta por vez, as suas palavras, "não sei" é resposta
-válida, número só quando você sustenta, nome de cliente e número de receita ficam de fora.
+válida, número só quando você sustenta, nome de cliente fica de fora, e número de receita, custo ou
+preço só entra quando você sabe que pode expor.

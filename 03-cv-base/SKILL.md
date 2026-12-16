@@ -82,12 +82,14 @@ Se faltar algo importante, a IA pergunta antes de escrever.
    separa da outra: aqui as vagas modelo calibram o CV base, e em `/cv-por-vaga` a vaga específica é o
    roteiro.
 3. **Escolher o que entra, só do Confirmado.** Para cada experiência do Confirmado, a pergunta é se
-   ela prova o cargo e a stack do Alvo. Nunca entram: Pendentes (P), "O que eu não digo", receita e
-   custo em valor absoluto (que viram comparação, número relativo, contagem ou preço público, como
-   "cut cloud cost by 30%"), salário atual e pretensão. O que fica fora do Alvo entra contado do ponto
-   de vista do Alvo: no exemplo do artigo "Currículo genérico", o pipeline de dados virou "os
-   serviços que alimentam o pipeline", a infra virou "o deploy desses serviços" e o mobile foi para a
-   última linha. Em Skills, a área fora do Alvo entra numa categoria depois, ou no fim da categoria
+   ela prova o cargo e a stack do Alvo. Nunca entram: Pendentes (P), "O que eu não digo", salário
+   atual e pretensão. Receita, custo e preço de cliente em valor absoluto seguem a recomendação de
+   `../_comum/cv-regras.md`: ficam se a pessoa sabe que pode expor o número, viram comparação, número
+   relativo, contagem ou preço público (como "cut cloud cost by 30%") se ela sabe que é privado ou
+   confidencial, e na dúvida ficam de fora. O que fica fora do Alvo entra contado do ponto de vista do
+   Alvo: no exemplo do artigo "Currículo genérico", o pipeline de dados virou "os serviços que
+   alimentam o pipeline", a infra virou "o deploy desses serviços" e o mobile foi para a última
+   linha. Em Skills, a área fora do Alvo entra numa categoria depois, ou no fim da categoria
    certa, sem competir com a stack do Alvo no topo. Mostre a seleção à pessoa antes de escrever: o
    que entra, o que fica de fora e por quê. Espere o ok ou a correção, porque quem decide é ela; o
    CV é dela.
